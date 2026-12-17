@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --site-bg: #141619;
+    --site-surface: #1c1f24;
+    --site-surface-elevated: #23272e;
+    --site-accent: #f7f7f5;
+    --site-muted: #bcc0c8;
+    --site-border: rgba(255, 255, 255, 0.13);
+    --font-display-kr: "Noto Serif KR", "Pretendard Variable", Pretendard, serif;
+    --font-body-kr: "Pretendard Variable", Pretendard, "Noto Sans KR", sans-serif;
+    --font-editorial-en: "Cormorant Garamond", "Noto Serif KR", Georgia, serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--site-bg);
+    color: var(--site-accent);
+    font-family: var(--font-body-kr);
+  }
+
+  body {
+    background-color: var(--site-bg);
+    color: var(--site-accent);
+    overflow-x: clip;
+  }
+}
+
+.font-editorial-en {
+  font-family: var(--font-editorial-en);
+}
+
+.font-display-site {
+  font-family: var(--font-display-kr);
+}
+
+.font-body-site {
+  font-family: var(--font-body-kr);
+}
+
+/* Custom subtle scrollbar for dark luxury aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #141619;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

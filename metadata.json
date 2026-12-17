@@ -1,0 +1,6 @@
+{
+  "name": "홍콩온사랑교회",
+  "description": "하나님을 사랑하고 이웃을 사랑하는 복음 중심의 선교적 공동체, 홍콩온사랑교회 공식 웹사이트입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
